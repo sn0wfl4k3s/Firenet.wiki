@@ -1,5 +1,3 @@
-# Query
-
 Once you've instantiated the database context, there are two ways to construct queries. 
 
 ## Prerequisites

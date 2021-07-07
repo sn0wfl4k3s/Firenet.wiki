@@ -3,7 +3,7 @@
 Once you've instantiated the database context, there are two ways to construct queries. 
 
 ## First Way
-The first ways is importing the namespaces 'Firenet' and 'System.Linq' and using the 'Query' from the own api google cloud invoking the method 'Query()' like:
+The first ways is importing the namespaces 'Firenet' and 'System.Linq' and using the 'Query' from the own api google cloud invoking the method 'Query()' and using the methods that is avaible [here](https://googleapis.github.io/google-cloud-dotnet/docs/Google.Cloud.Firestore/api/Google.Cloud.Firestore.Query.html).
 
 ![image](https://user-images.githubusercontent.com/30809620/124674989-260e6080-de92-11eb-8036-728a00ac666d.png)
 
